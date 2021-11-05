@@ -22,7 +22,7 @@ Observer pattern
 - Overview 
 - Issues with the Current System
 
-**Chapter 3. Proposed system **
+**Chapter 3. Proposed system**
 - Overview 
 - Functional Requirements (Isa and cams)
 - Nonfunctional Requirements  (Isa and cams)
@@ -33,6 +33,6 @@ Observer pattern
  - Dynamic Model 
  - User Interface 
 
-**Chapter 4 **
+**Chapter 4**
 - Acronyms 
 - Glossary 
