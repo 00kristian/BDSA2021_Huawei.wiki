@@ -2,4 +2,31 @@
 
 ## Notes 5/11-2021
 
-Design patterns
+Design patterns: 
+
+Observer pattern 
+- Chat system?
+- UI 
+- Preferences for a project - updating student and project matches 
+
+RAD 
+Chapter 1. Introduction
+- Purpose of the System
+- Scope of the System 
+- Objectives and Success Criteria of the Project
+- Definitions, Acronyms, and Abbreviations  
+- References 
+- Overview 
+
+Chapter 2. Current system 
+- Overview 
+- Issues with the Current System
+
+Chapter 3. Proposed system 
+- Overview 
+- Functional Requirements (Isa and cams)
+- Nonfunctional Requirements  (Isa and cams)
+- System Models 
+
+Chapter 4 
+- 
