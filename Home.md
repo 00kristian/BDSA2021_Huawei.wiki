@@ -22,7 +22,7 @@ videos: https://channel9.msdn.com/Series/Beginners-Series-to-Blazor
 - References 
 - Overview 
 
-**Chapter 2. The current system (ASK LIPPERT)**
+**Chapter 2. The current system (Sarah and Maj)**
 - Overview 
 - Issues with the Current System
 
