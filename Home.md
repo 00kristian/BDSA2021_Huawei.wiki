@@ -9,6 +9,10 @@ Observer pattern
 - UI 
 - Preferences for a project - updating student and project matches 
 
+### Web API 
+- Blazor 
+videos: https://channel9.msdn.com/Series/Beginners-Series-to-Blazor 
+
 ## RAD 
 **Chapter 1. Introduction (Sarah and Maj)**
 - Purpose of the System
