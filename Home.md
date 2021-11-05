@@ -33,7 +33,7 @@ Observer pattern
 * * Dynamic Model 
 * * User Interface 
 
-**Chapter 4**
+**Chapter 4. Glossary and Acronyms**
 - Acronyms 
 - Glossary 
 
