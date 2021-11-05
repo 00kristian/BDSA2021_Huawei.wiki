@@ -2,7 +2,7 @@
 
 ## Notes 5/11-2021
 
-## Design patterns: 
+### Design patterns: 
 
 Observer pattern 
 - Chat system?
