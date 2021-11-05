@@ -31,11 +31,11 @@ videos: https://channel9.msdn.com/Series/Beginners-Series-to-Blazor
 - Functional Requirements (Isa and cams)
 - Nonfunctional Requirements  (Isa and cams)
 * System Models (Berlin and Lukas) 
-* * Scenarios 
-* * Use Case Model 
-* * Object Model 
-* * Dynamic Model 
-* * User Interface 
+  * Scenarios 
+  * Use Case Model 
+  * Object Model 
+  * Dynamic Model 
+  * User Interface 
 
 **Chapter 4. Glossary and Acronyms**
 - Acronyms 
