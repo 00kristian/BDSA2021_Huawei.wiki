@@ -2,9 +2,9 @@
 
 ## Notes 5/11-2021
 
-Design patterns: 
+## Design patterns: 
 
-## Observer pattern 
+Observer pattern 
 - Chat system?
 - UI 
 - Preferences for a project - updating student and project matches 
