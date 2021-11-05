@@ -9,7 +9,7 @@ Observer pattern
 - UI 
 - Preferences for a project - updating student and project matches 
 
-RAD 
+## RAD 
 Chapter 1. Introduction
 - Purpose of the System
 - Scope of the System 
@@ -27,6 +27,3 @@ Chapter 3. Proposed system
 - Functional Requirements (Isa and cams)
 - Nonfunctional Requirements  (Isa and cams)
 - System Models 
-
-Chapter 4 
-- 
