@@ -27,9 +27,9 @@ videos: https://channel9.msdn.com/Series/Beginners-Series-to-Blazor
 - Issues with the Current System
 
 **Chapter 3. Proposed system**
-- Overview 
-- Functional Requirements (Isa and cams)
-- Nonfunctional Requirements  (Isa and cams)
+* Overview 
+* Functional Requirements (Isa and cams)
+* Nonfunctional Requirements  (Isa and cams)
 * System Models (Berlin and Lukas) 
   * Scenarios 
   * Use Case Model 
