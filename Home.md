@@ -38,16 +38,16 @@ Observer pattern
 - Glossary 
 
 ## SDD
-**1. Introduction**
+**Chapter 1. Introduction**
 - Purpose of the System 
 - Design Goals 
 - Definitions, Acronyms and Abbreviations 
 - References 
 - Overview 
 
-**2. Current Software Architecture**
+**Chapter 2. Current Software Architecture**
 
-**3. Proposed Software Architecture**
+**Chapter 3. Proposed Software Architecture**
 - Overview 
 - Subsystem Decomposition 
 - Hardware/Software Mapping 
@@ -56,9 +56,9 @@ Observer pattern
 - Global Software Control 
 - Boundary Conditions 
 
-**4. Subsystem Services**
+**Chapter 4. Subsystem Services**
 
-**5. Glossary and Acronyms**
+**Chapter 5. Glossary and Acronyms**
 - Acronyms 
 - Glossary 
 
