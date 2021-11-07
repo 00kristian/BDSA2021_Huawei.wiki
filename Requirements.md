@@ -35,7 +35,7 @@
 
 **Performance**
 
-**NFR-XX **
+**NFR-XX**
 * The application shall open within X minutes time period 
 
 **NFR-XX**
