@@ -2,7 +2,7 @@
 
 ### Functional requirements 
 
-**FR-01 **
+**FR-01**
 A student shall be able to create a personal profile and log in using their personal credentials. 
 
 **FR-02**
