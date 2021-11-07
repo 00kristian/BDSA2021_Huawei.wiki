@@ -35,29 +35,29 @@
 
 **Performance**
 
-**NFR-XX**
+**NFR-03**
 * The application shall open within X minutes time period 
 
-**NFR-XX**
+**NFR-04**
 * The application shall react within X minutes after a user input 
 * Supportability
 
 **Implementation**
 
-**NFR-XX**
+**NFR-05**
 * The main programming language will be C# 
 
-**NFR-XX**
+**NFR-06**
 * The application shall be able to run on both Windows, Mac and Linux computers **
 
-**NFR-XX **
+**NFR-07**
 * The front end shall be implemented using the Blazor framework
 
-**NFR-XX**
+**NFR-08**
 * The application shall utilize a SQL database to store data.
 
-**NFR-XX**
+**NFR-09**
 * The program shall use ASP.NET Core Web API
 
-**NFR-XX**
+**NFR-10**
 * The program shall be extendable and modular. 
