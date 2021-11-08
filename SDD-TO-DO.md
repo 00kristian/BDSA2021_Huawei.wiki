@@ -1,10 +1,10 @@
 ## SDD TO DO
 
-### Chapter 1 (Berlin og Lukas)
+### Chapter 1 Introduction (Berlin og Lukas)
 
-### Chapter 2 - not relevant 
+### Chapter 2 Current Software Architecture - not relevant 
 
-### Chapter 3
+### Chapter 3 Proposed Software Architecture
 **(isa og cams)**
 * 3.1  Overview
 * 3.2  Subsystem Decomposition
@@ -17,5 +17,5 @@
 * 3.7  Boundary Conditions
 
 
-### Chapter 4 
+### Chapter 4 Subsystem Services
 
