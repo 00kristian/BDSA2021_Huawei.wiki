@@ -2,7 +2,7 @@
 
 **Review 12/11**
 * Subsystem Decomposition (SDD ch.3)
-* * Hvordan? Diagrammer? 
+  * Hvordan? Diagrammer? 
 * Mapping (SSD ch.3)
-* * what? Skema?
+  * what? Skema?
 * Reliability (RAD ch.3)
