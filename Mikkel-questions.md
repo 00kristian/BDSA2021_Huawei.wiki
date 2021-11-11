@@ -1,6 +1,7 @@
 ### Mikkel questions 
 
 **Review 12/11**
+
 SDD:
 * Subsystem Decomposition (SDD ch. 3.2)
   * Hvordan? Diagrammer?
