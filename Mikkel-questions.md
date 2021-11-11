@@ -1,10 +1,17 @@
 ### Mikkel questions 
 
 **Review 12/11**
-* Subsystem Decomposition (SDD ch.3)
-  * Hvordan? Diagrammer? 
+SDD:
+* Subsystem Decomposition (SDD ch. 3.2)
+  * Hvordan? Diagrammer?
+  * Hvordan afgrænser vi?
   * Er database et subsystem? 
-* Mapping (SSD ch.3)
+* Hardware/Software Mapping (SSD ch. 3.3)
   * what? Skema?
+  * Er vi ude i noget med docker?
+
+RAD:
 * Reliability (RAD ch.3)
-* Hvordan starter vi med at programmere?
+
+Andet:
+* Hvordan/Hvor starter vi med at programmere?
