@@ -6,3 +6,4 @@
 * Mapping (SSD ch.3)
   * what? Skema?
 * Reliability (RAD ch.3)
+* Hvordan starter vi med at programmere?
