@@ -10,6 +10,8 @@ SDD:
 * Hardware/Software Mapping (SSD ch. 3.3)
   * what? Skema?
   * Er vi ude i noget med docker?
+* Boundary Conditions (SSD ch. 3.7)
+  * Boundary Conditions??
 
 RAD:
 * Reliability (RAD ch.3)
