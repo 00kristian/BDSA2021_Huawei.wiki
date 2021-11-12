@@ -1,21 +1,18 @@
-## SDD TO DO
+##TO DO (onsdag 17/11 kl. 17:00) 
 
-### Chapter 1 Introduction (Berlin og Lukas)
+Team 1 (Lukas & Berlin) 
+* Retter RAD 
+* Sæt kode op 
 
-### Chapter 2 Current Software Architecture - not relevant 
-
-### Chapter 3 Proposed Software Architecture
-**(isa og cams)**
-* 3.1  Overview
-* 3.2  Subsystem Decomposition
-* 3.3  Hardware/Software Mapping
-* 3.4  Persistent Data Management
-
-**(Maj og Sarah)**
-* 3.5  Access Control and Security
-* 3.6  Global Software Control
-* 3.7  Boundary Conditions
+Team 2 & 3
+Uddyb emnerne noget mere...
+* Chapter 3
+  * 2. Subsystem decomposition  (isa & maj) 
+  * 3. Hardware/Software Mapping (cams & sarah) 
+  * 4. Persistent Data Management (isa & maj)
+  * 5. Access Control and Security (cams & sarah) 
+  * 6. Global Software Control (isa & maj)
+  * 7. Boundary Conditions (cams & sarah) 
 
 
-### Chapter 4 Subsystem Services
 
