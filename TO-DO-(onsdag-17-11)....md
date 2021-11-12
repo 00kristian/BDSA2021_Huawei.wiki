@@ -7,12 +7,12 @@ Team 1 (Lukas & Berlin...)
 Team 2 & 3
 Uddyb emnerne noget mere...
 * Chapter 3
-  * 2. Subsystem decomposition  (isa & maj) 
-  * 3. Hardware/Software Mapping (cams & sarah) 
-  * 4. Persistent Data Management (isa & maj)
-  * 5. Access Control and Security (cams & sarah) 
-  * 6. Global Software Control (isa & maj)
-  * 7. Boundary Conditions (cams & sarah) 
+  * Subsystem decomposition  (isa & maj) 
+  * Hardware/Software Mapping (cams & sarah) 
+  * Persistent Data Management (isa & maj)
+  * Access Control and Security (cams & sarah) 
+  * Global Software Control (isa & maj)
+  * Boundary Conditions (cams & sarah) 
 
 
 
