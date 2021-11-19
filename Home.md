@@ -14,7 +14,7 @@ Observer pattern
 videos: https://channel9.msdn.com/Series/Beginners-Series-to-Blazor 
 
 ## Security 
-- Security in ASP.NET Core Web API
+- Security in ASP.NET Core Web API //
 https://docs.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/hosted-with-azure-active-directory?view=aspnetcore-6.0
 
 ## RAD 
