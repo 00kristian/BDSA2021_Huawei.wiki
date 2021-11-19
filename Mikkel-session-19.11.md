@@ -1,4 +1,6 @@
 ## Spørgsmål til Mikkel
-* Isas computer fungerer ikke hjælp
+* Isas computer fungerer ikke hjælp (den fungerer nok nu)
 * Hvilken vej skal pilen pege ift nedarvning
 * Mikkel min dreng hvad er dependency injection?
+* Hvornår ville det være smart at starte på security?
+  * Er det i API'en vi skal tilføje vores security stuff?
