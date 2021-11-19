@@ -3,4 +3,4 @@
 * Hvilken vej skal pilen pege ift nedarvning
 * Mikkel min dreng hvad er dependency injection?
 * Hvornår ville det være smart at starte på security?
-  * Er det i API'en vi skal tilføje vores security stuff?
+  * Er det under API'en vi skal tilføje vores security stuff?
