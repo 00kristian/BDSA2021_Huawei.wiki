@@ -1,3 +1,4 @@
+BDSA_Huawei
 API app Application (client) ID: f2608120-ed0a-498f-8f25-39c6d17659cb
 
 
@@ -9,3 +10,10 @@ AAD Primary/Publisher/Tenant domain:  Krbjproject.onmicrosoft.com
 App ID URI: api://f2608120-ed0a-498f-8f25-39c6d17659cb
 
 Scope name: API.Access
+
+BDSA_client
+API app Application (client) ID: 10831650-eccb-49b5-8cb7-61f1ee42cda1
+
+
+
+
