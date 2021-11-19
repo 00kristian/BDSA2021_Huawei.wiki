@@ -1,7 +1,7 @@
-API app Application (client) ID: 
+API app Application (client) ID: f2608120-ed0a-498f-8f25-39c6d17659cb
 
 
-Directory (tenant) ID:
+Directory (tenant) ID: 5a721a8b-5626-4da9-9a9a-c8c2092e5e45
 
 
-AAD Primary/Publisher/Tenant domain:
+AAD Primary/Publisher/Tenant domain:  Krbjproject.onmicrosoft.com
