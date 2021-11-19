@@ -16,6 +16,7 @@ videos: https://channel9.msdn.com/Series/Beginners-Series-to-Blazor
 ### Security 
 - Security in ASP.NET Core Web API:
 https://docs.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/hosted-with-azure-active-directory?view=aspnetcore-6.0
+- Hosting ASP.NET Core images with Docker over HTTPS https://docs.microsoft.com/en-us/aspnet/core/security/docker-https?view=aspnetcore-6.0 
 
 ## RAD 
 **Chapter 1. Introduction (Sarah and Maj)**
