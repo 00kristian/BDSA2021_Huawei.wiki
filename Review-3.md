@@ -1,7 +1,7 @@
 ### Focus points for review 3:
 - What is the current status?  
 RAD og SDD = godt igang. Gode noter. Mangler stadig ting vi synes er lidt sværere at komme videre med uden vi har implementeret mere af projektet
-ODD = Startet på det men mangler stadig en del 
+ODD = Startet på det men mangler stadig en del  
 Implementation
 - Interfaces are almost done 
 > - still missing some repository interfaces 
