@@ -7,6 +7,8 @@ Implementation
   - Azure is almost done - still have to make sure Paulo and Rasmus can log in (Mabey censor as well?) 
   - DTO's and repositories started 
   - Testing started   
+
+
 Still missing a name :(   
 Docker working? 
 
