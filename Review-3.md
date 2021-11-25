@@ -11,7 +11,7 @@ Implementation
 Still missing a name :( 
 Docker working? 
 
-- Will you manage to complete it?
-- How is the project doing in terms of testing?
+- Will you manage to complete it? - hopefully 
+- How is the project doing in terms of testing? Hopefully doing fine 
 - Discuss non-functional requirements
 - Demo the current status of the system
