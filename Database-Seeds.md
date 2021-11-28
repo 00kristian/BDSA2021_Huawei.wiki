@@ -2,14 +2,14 @@
 - Title
 - Id
 - Description
-- Due Date (When should the project be handed in)
+- Due Date (When should the project be handed in): dd/mm/yy
 - Intended work hours
-- Language
+- Language: English, Danish
 - Keywords: Java, Python, C#, F#, AI, Algorithms, Machine Learning, Security, UI, UX
 - Skill requirement description
 - Supervisor
-- Workdays
-- Location
+- Workdays: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- Location: Remote, On site
 - Thesis or project?
 
 ## Project 1
