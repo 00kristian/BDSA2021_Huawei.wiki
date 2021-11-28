@@ -4,12 +4,12 @@
 - Text that explains the website and usage.
 - All projects are displayed here.
 
-##Explore
+## Explore
 - Projects that fit your preferences the best (your matches)
 - Almost blank page before preferences has been filled
 - -> Text that refers you to the preference testing
 
-##Projects
+## Projects
 - Your applied projects.
 
 ## Userpage
