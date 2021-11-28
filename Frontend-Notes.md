@@ -1,4 +1,5 @@
 # Pages and what they should contain
+
 ## Homepage
 - Text that explains the website and usage.
 - All projects are displayed here.
