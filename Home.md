@@ -71,3 +71,5 @@ https://docs.microsoft.com/en-us/aspnet/core/blazor/security/webassembly/hosted-
 - Acronyms 
 - Glossary 
 
+## Database
+- Use factory and seeding for projects
