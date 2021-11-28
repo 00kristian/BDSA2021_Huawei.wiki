@@ -17,6 +17,8 @@
 ## Userpage
 - Your information.
 - Link to the preferences survey.
+- Should get random id assigned.
+- DOB, university and degree should be filled out in the preferences survey.
 
 # Features
 
