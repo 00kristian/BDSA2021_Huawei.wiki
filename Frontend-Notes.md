@@ -4,6 +4,7 @@
 - Text that explains the website and usage.
 - All projects are displayed here
 -> The projects are displayed as text.
+- The professors name should be displayed under the project name.
 
 ## Explore
 - Projects that fit your preferences the best (your matches).
@@ -16,6 +17,8 @@
 ## Userpage
 - Your information.
 - Link to the preferences survey.
+
+# Features
 
 ## Searchbar
 - Should be found on every page.
