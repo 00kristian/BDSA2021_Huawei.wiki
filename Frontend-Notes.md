@@ -7,7 +7,7 @@
 ## Explore
 - Projects that fit your preferences the best (your matches)
 - Almost blank page before preferences has been filled
-- -> Text that refers you to the preference testing
+-> Text that refers you to the preference testing
 
 ## Projects
 - Your applied projects.
