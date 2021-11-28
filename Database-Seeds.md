@@ -5,7 +5,7 @@
 - Due Date (When should the project be handed in)
 - Intended work hours
 - Language
-- Keywords
+- Keywords: Java, Python, C#, F#, AI, Algorithms, Machine Learning, Security, UI, UX
 - Skill requirement description
 - Supervisor
 - Workdays
