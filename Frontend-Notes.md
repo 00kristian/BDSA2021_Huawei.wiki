@@ -2,7 +2,8 @@
 
 ## Homepage
 - Text that explains the website and usage.
-- All projects are displayed here.
+- All projects are displayed here
+-> The projects are displayed as text.
 
 ## Explore
 - Projects that fit your preferences the best (your matches).
@@ -20,6 +21,12 @@
 - Should be found on every page.
 - You can search for keywords.
 - Links you to page only found through the searchbar.
+
+## Project page
+- Opens when project has been selected
+-> think LearnIT elective page
+- Nice if you could have a sneak peak before going to the page, but most important that a project and its info are opened on the next page.
+- Button to apply for project/thesis at the bottom
 
 # Notes for decision making
 - Should you be able to apply to more than one project?
