@@ -62,7 +62,7 @@
 - Intended work hours: 7,5 ECTS
 - Language: Dansk
 - Keywords: UI, UX
-- Skill requirement description: Den studerende skal have bestået kurser om introduction til UI og UX
+- Skill requirement description: Den studerende skal have bestået kurser om introduktion til UI og UX
 - Supervisor: Håkan Lundell
 - Workdays: Wednesday, Friday
 - Location: On site
