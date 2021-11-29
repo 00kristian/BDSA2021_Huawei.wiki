@@ -35,3 +35,10 @@
 
 # Notes for decision making
 - Should you be able to apply to more than one project?
+
+# TODO
+- Create preference page
+- Find out how to search for keywords
+- Find out how to get the data from the database into the website
+- Create "single" project page. How to create one file for all project?
+- Put the data into the website when able to.
