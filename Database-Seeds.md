@@ -13,74 +13,74 @@
 - Thesis or project?
 
 ## Project 1
-- Title
+- The fight against cyber attacks
 - 0
-- Description
-- Due Date (When should the project be handed in)
-- Intended work hours
-- Language
-- Keywords
-- Skill requirement description
-- Supervisor
-- Workdays
-- Location
-- Thesis or project?
+- Description: For this project, the student will have to write their own encryption methods in order to withstand cyber attacks.
+- Due Date: 15/05/22
+- Intended work hours: 7,5 ECTS
+- Language: English
+- Keywords: Security, Python
+- Skill requirement description: The student is expected to have taken a course on security and knows how to code in python.
+- Supervisor: Sonja Pedersen
+- Workdays: Tuesday, Thursday, Friday
+- Location: Onsite
+- Thesis or project? Project
 
 ## Project 2
-- Title
+- Kunstig intelligens og indflydelse på UX
 - 1
-- Description
-- Due Date (When should the project be handed in)
-- Intended work hours
-- Language
-- Keywords
-- Skill requirement description
-- Supervisor
-- Workdays
-- Location
-- Thesis or project?
+- Description: I denne afhandling skal den studerende undersøge hvorvidt og hvordan kunstig intelligens kan anvendes på UX området.
+- Due Date: 30/04/22
+- Intended work hours: 15 ECTS
+- Language: Danish
+- Keywords: UX, AI
+- Skill requirement description: Den studerende skal have bestået et tidligere kursus om kunstig intelligens.
+- Supervisor: Lars Larsen
+- Workdays: Monday, Wednesday, Thursday
+- Location: Remote
+- Thesis or project? Thesis
 
 ## Project 3
-- Title
+- Preference Matching
 - 2
-- Description
+- Description: For this thesis, the student has to write their own matching algorithm and reason for its quality.
 - Due Date (When should the project be handed in)
-- Intended work hours
-- Language
-- Keywords
-- Skill requirement description
-- Supervisor
-- Workdays
-- Location
-- Thesis or project?
+- Intended work hours: 15 ECTS
+- Language: English
+- Keywords: Java, Algorithms
+- Skill requirement description: The student should have prior experience in both java and algorithms
+- Supervisor: Kingsley Richards
+- Workdays: Monday, Tuesday, Wednesday
+- Location: Online
+- Thesis or project? Thesis
 
 ## Project 4
-- Title
+- Hjemmeside design og brugeroplevelse
 - 3
-- Description
-- Due Date (When should the project be handed in)
-- Intended work hours
-- Language
-- Keywords
-- Skill requirement description
-- Supervisor
-- Workdays
-- Location
-- Thesis or project?
+- Description: I dette projekt skal den studerende designe en ny hjemmeside i samarbejde med et lokalt firma.
+- Due Date: 01/03/22
+- Intended work hours: 7,5 ECTS
+- Language: Dansk
+- Keywords: UI, UX
+- Skill requirement description: Den studerende skal have bestået kurser om introduction til UI og UX
+- Supervisor: Håkan Lundell
+- Workdays: Wednesday, Friday
+- Location: On site
+- Thesis or project? Project
 
 ## Project 5
-- Title
+- Improving speech recognition
 - 4
-- Description
-- Due Date (When should the project be handed in)
-- Intended work hours
-- Language
-- Keywords
-- Skill requirement description
-- Supervisor
-- Workdays
-- Location
-- Thesis or project?
+- Description: In this project, the student will be tasked with improving a speech recognition software
+- Due Date: 30/05/22
+- Intended work hours: 7.5 ECTS
+- Language: English
+- Keywords: Machine Learning, AI
+- Skill requirement description: The students needs to have prior experience with both machine learning and AI.
+- Supervisor: Leigh Duke
+- Workdays: Monday, Thursday, Friday
+- Location: On site
+- Thesis or project? Project
 
 ## Project 6
 - Title: Misbehaving AI
