@@ -42,4 +42,4 @@
 - Find out how to get the data from the database into the website
 - Create "single" project page. How to create one file for all project?
 - Put the data into the website when able to.
-- Gem key-word search baren når man ikke er logget ind
+- Hide the search bar when you aren't logged in.
