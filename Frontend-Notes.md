@@ -34,6 +34,7 @@
 - Find out how to get the data from the database into the website
 - Create "single" project page. How to create one file for all project?
 - Put the data into the website when able to.
+- The back button for viewing a project needs to go back to previous page, not just the home page.
 
 # Useful Links
 - https://docs.microsoft.com/da-dk/shows/Beginners-Series-to-Blazor/
