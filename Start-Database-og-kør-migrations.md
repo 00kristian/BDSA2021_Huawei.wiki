@@ -9,9 +9,11 @@ docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=$password" -p 1433:1433 -d mcr.mic
 $connectionString = "Server=localhost;Database=$database;User Id=sa;Password=$password;Trusted_Connection=False;Encrypt=False"
 
 cd ./Server
+
 dotnet user-secrets set "ConnectionStrings:ProjectBankDB" "$connectionString"
 
 cd ../Infrastructure
+
 dotnet user-secrets set "ConnectionStrings:ProjectBankDB" "$connectionString"
 
 # Lav en migration sådan (I Infrastrucure mappen):
