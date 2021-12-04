@@ -42,3 +42,6 @@
 - Find out how to get the data from the database into the website
 - Create "single" project page. How to create one file for all project?
 - Put the data into the website when able to.
+
+# Useful Links
+- https://docs.microsoft.com/da-dk/shows/Beginners-Series-to-Blazor/
