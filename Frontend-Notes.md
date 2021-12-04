@@ -37,3 +37,4 @@
 
 # Useful Links
 - https://docs.microsoft.com/da-dk/shows/Beginners-Series-to-Blazor/
+- For home page: https://github.com/ondfisk/BDSA2021/blob/main/MyApp.Client/Pages/Characters.razor
