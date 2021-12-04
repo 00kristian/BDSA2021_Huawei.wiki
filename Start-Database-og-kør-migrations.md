@@ -1,4 +1,4 @@
-# Skriv følgende i en powershell terminal fra den øverste mappe (husk docker desktop skal køre):
+# Start database, Skriv følgende i en powershell terminal fra den øverste mappe (husk docker desktop skal køre):
 
 $password = "TilJuleBalINisseLand10000"
 
