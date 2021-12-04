@@ -21,3 +21,9 @@ Sørg for at ef toolet er installeret: dotnet tool install --global dotnet-ef
 dotnet ef migrations add {MIGRATION_NAME} -s . --context ProjectBankContext
 
 dotnet ef database update -s . --context ProjectBankContext
+
+# Check DBen ud i Azure Data studio:
+
+Tryk "new connection"
+
+Udfyld sådan:![](https://i.imgur.com/XNcs4Fo.png)
