@@ -14,17 +14,11 @@
 ## Projects
 - Your applied projects.
 
-## Userpage
-- Your information.
-- Link to the preferences survey.
-- Should get random id assigned.
-- DOB, university and degree should be filled out in the preferences survey.
+## Userpage = DONE
 
 # Features
 
 ## Searchbar
-- Should be found on every page.
-- You can search for keywords.
 - Links you to page only found through the searchbar.
 
 ## Project page
@@ -33,8 +27,6 @@
 - Nice if you could have a sneak peak before going to the page, but most important that a project and its info are opened on the next page.
 - Button to apply for project/thesis at the bottom
 
-# Notes for decision making
-- Should you be able to apply to more than one project?
 
 # TODO
 - Create preference page
