@@ -29,7 +29,6 @@
 
 
 # TODO
-- Create preference page
 - Find out how to search for keywords
 - Find out how to get the data from the database into the website
 - Create "single" project page. How to create one file for all project?
