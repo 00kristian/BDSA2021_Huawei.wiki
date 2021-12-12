@@ -13,3 +13,4 @@
 # What do we need to look at further?
 - Make docker work
 - Continue writing report
+- Make a README file
