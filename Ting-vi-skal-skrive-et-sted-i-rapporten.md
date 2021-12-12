@@ -1,0 +1,1 @@
+Der skal skrives at den automatisk vælger onsite og dansk som en default preference. 
