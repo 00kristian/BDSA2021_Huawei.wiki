@@ -1,6 +1,5 @@
 # What do we work on today?
 - Write Unit tests
-- Start looking at testing strategy: Integration testing; System; Acceptance testing
 - Work on responsiveness of the website
 - Work on the look of the website
 
@@ -14,3 +13,4 @@
 # What do we need to look at further?
 - Continue writing report
 - Make a README file - under construction
+- Start writing and conduction acceptance testing -> client 
