@@ -1,4 +1,5 @@
 # What do we work on today?
+- Fix searching method
 - Fix bugs in matching algorithm
 - Write Unit tests
 - Start looking at testing strategy: Integration testing; System; Acceptance testing
