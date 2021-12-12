@@ -5,6 +5,6 @@
 - Work on responsiveness of the website
 - Work on the look of the website
 
-# What do need to look at further?
+# What do we need to look at further?
 - Make docker work
 - Continue writing report
